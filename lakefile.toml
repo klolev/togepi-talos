@@ -5,7 +5,8 @@ testDriver = "Tests"
 
 [[require]]
 name = "Togepi"
-path = ".."
+git = "https://github.com/klolev/togepi"
+rev = "main"
 
 [[lean_lib]]
 name = "TogepiTalos"
