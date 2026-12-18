@@ -1,0 +1,14 @@
+name = "TogepiTalos"
+version = "0.1.0"
+defaultTargets = ["TogepiTalos"]
+testDriver = "Tests"
+
+[[require]]
+name = "Togepi"
+path = ".."
+
+[[lean_lib]]
+name = "TogepiTalos"
+
+[[lean_lib]]
+name = "Tests"
